@@ -18,8 +18,8 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
-        uses: actions/checkout@v4
+      - name: Checkout repository
+        run: git clone --branch main --depth 1 "https://github.com/${{ github.repository }}.git" .
 
       - name: Setup pnpm
         uses: pnpm/action-setup@v4
