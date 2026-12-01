@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+@import 'tailwindcss';
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #0b0d12;
+    color: #0b0d12;
+  }
+
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: #f4f1e8;
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+.font-display {
+  font-family: 'Space Grotesk', system-ui, sans-serif;
+  font-weight: 700;
+  line-height: 0.98;
+  letter-spacing: -0.03em;
+}
+
+/* Subtle isometric jacquard weave echoing the 2026 jersey fabric */
+.jersey-weave-bg {
+  background-color: #f4f1e8;
+  background-image:
+    linear-gradient(30deg, rgba(30, 115, 216, 0.045) 12%, transparent 12.5%, transparent 87%, rgba(30, 115, 216, 0.045) 87.5%, rgba(30, 115, 216, 0.045)),
+    linear-gradient(150deg, rgba(30, 115, 216, 0.045) 12%, transparent 12.5%, transparent 87%, rgba(30, 115, 216, 0.045) 87.5%, rgba(30, 115, 216, 0.045)),
+    linear-gradient(30deg, rgba(30, 115, 216, 0.045) 12%, transparent 12.5%, transparent 87%, rgba(30, 115, 216, 0.045) 87.5%, rgba(30, 115, 216, 0.045)),
+    linear-gradient(150deg, rgba(30, 115, 216, 0.045) 12%, transparent 12.5%, transparent 87%, rgba(30, 115, 216, 0.045) 87.5%, rgba(30, 115, 216, 0.045));
+  background-size: 48px 84px;
+  background-position: 0 0, 0 0, 24px 42px, 24px 42px;
+}
+
+@keyframes heroRise {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-hero-rise {
+  animation: heroRise 0.75s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-hero-rise-d1 {
+  animation: heroRise 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.1s both;
+}
+
+.animate-hero-rise-d2 {
+  animation: heroRise 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.2s both;
+}
+
+.animate-hero-rise-d3 {
+  animation: heroRise 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.3s both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-hero-rise,
+  .animate-hero-rise-d1,
+  .animate-hero-rise-d2,
+  .animate-hero-rise-d3 {
+    animation: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

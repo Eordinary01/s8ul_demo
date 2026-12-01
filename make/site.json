@@ -1,0 +1,10 @@
+{
+  "description": "Explore S8UL Esports fan-concept merchandise, browse collections, view jersey details, and choose a player and size in a showcase store with no real checkout.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
