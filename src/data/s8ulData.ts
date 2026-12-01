@@ -24,7 +24,10 @@ export interface KitPillar {
   status: string;
 }
 
-const SHARED_STAGE_VIDEO = '/e0fe354b34de4ff7b7a212c713ff53d0.HD-1080p-7.2Mbps-98542355.mp4';
+export const asset = (file: string) =>
+  `${import.meta.env.BASE_URL}${file.replace(/^\//, '')}`;
+
+const SHARED_STAGE_VIDEO = asset('e0fe354b34de4ff7b7a212c713ff53d0.HD-1080p-7.2Mbps-98542355.mp4');
 
 export const PLAYERS: PlayerProfile[] = [
   {
@@ -69,7 +72,7 @@ export const LEGACY_LEVELS: LegacyLevel[] = [
       'S8UL turned Indian gaming from a regional scene into a global cultural benchmark—winning Esports Content Group of the Year four years running.',
     metric: '4× CONSECUTIVE',
     videoSrc: `${SHARED_STAGE_VIDEO}#t=0`,
-    poster: '/IMG-03_hero-still.jpg',
+    poster: asset('IMG-03_hero-still.jpg'),
   },
   {
     level: 'LVL 02 / THE BATTLEGROUND',
@@ -80,7 +83,7 @@ export const LEGACY_LEVELS: LegacyLevel[] = [
       'Every drop, every rotation, every final zone—forged in front of packed arenas and millions of concurrent fans.',
     metric: 'ARENA PROVEN',
     videoSrc: `${SHARED_STAGE_VIDEO}#t=8`,
-    poster: '/IMG-03_hero-still.jpg',
+    poster: asset('IMG-03_hero-still.jpg'),
   },
   {
     level: 'LVL 03 / CHAMPIONSHIP SILVERWARE',
@@ -91,7 +94,7 @@ export const LEGACY_LEVELS: LegacyLevel[] = [
       'When the confetti fell over the Krafton stage, the squad lifted the trophy together—cementing the 5-star SouL crest.',
     metric: '5★ CHAMPIONS',
     videoSrc: `${SHARED_STAGE_VIDEO}#t=16`,
-    poster: '/IMG-03_hero-still.jpg',
+    poster: asset('IMG-03_hero-still.jpg'),
   },
   {
     level: 'LVL 04 / THE 2026 CHAPTER',
@@ -102,7 +105,7 @@ export const LEGACY_LEVELS: LegacyLevel[] = [
       'Cobalt shoulders, isometric S8UL weave, 5-star SouL crest, AMD Ryzen AI & iQOO backing—engineered for the next ascent.',
     metric: 'LAUNCHING NOW',
     videoSrc: `${SHARED_STAGE_VIDEO}#t=24`,
-    poster: '/IMG-03_hero-still.jpg',
+    poster: asset('IMG-03_hero-still.jpg'),
   },
 ];
 

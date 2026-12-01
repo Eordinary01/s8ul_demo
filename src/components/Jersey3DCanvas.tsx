@@ -1,6 +1,7 @@
 import { useEffect, useRef } from 'react';
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { asset } from '../data/s8ulData';
 
 interface Jersey3DCanvasProps {
   popProgress: number;
@@ -125,11 +126,11 @@ export function Jersey3DCanvas({
     scene.add(jerseyGroup);
 
     const loader = new THREE.TextureLoader();
-    const frontTex = loader.load('/S8UL_JERSEY_FRONT_1.webp');
+    const frontTex = loader.load(asset('S8UL_JERSEY_FRONT_1.webp'));
     frontTex.colorSpace = THREE.SRGBColorSpace;
     frontTex.anisotropy = 8;
 
-    const backTex = loader.load('/S8UL_JERSEY_BACK.webp');
+    const backTex = loader.load(asset('S8UL_JERSEY_BACK.webp'));
     backTex.colorSpace = THREE.SRGBColorSpace;
     backTex.anisotropy = 8;
 

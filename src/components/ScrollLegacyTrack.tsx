@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { LEGACY_LEVELS } from '../data/s8ulData';
+import { asset, LEGACY_LEVELS } from '../data/s8ulData';
 import { usePrefersReducedMotion, useScrollProgress } from '../hooks/useScrollProgress';
 
 export function ScrollLegacyTrack() {
@@ -140,7 +140,7 @@ export function ScrollLegacyTrack() {
                       <div className="absolute inset-x-0 bottom-0 flex items-center justify-between p-3.5">
                         <div className="flex items-center gap-2.5">
                           <img
-                            src="/IMG-01_logo.webp"
+                            src={asset('IMG-01_logo.webp')}
                             alt="S8UL Crest"
                             className="h-9 w-9 object-contain"
                           />
@@ -153,7 +153,7 @@ export function ScrollLegacyTrack() {
                         </div>
                         <div className="flex items-center gap-1.5 rounded-full border border-white/15 bg-[#0B0D12]/80 px-2.5 py-1 backdrop-blur-md">
                           <img
-                            src="/IMG-02_rocket-ref.png"
+                            src={asset('IMG-02_rocket-ref.png')}
                             alt="Rocket Mark"
                             className="h-4 w-4 object-contain"
                           />

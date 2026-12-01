@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { JerseyStudioSection } from './components/JerseyStudioSection';
 import { ScrollLegacyTrack } from './components/ScrollLegacyTrack';
-import { KIT_PILLARS } from './data/s8ulData';
+import { asset, KIT_PILLARS } from './data/s8ulData';
 import {
   useInViewReveal,
   usePrefersReducedMotion,
@@ -198,7 +198,7 @@ export default function App() {
 
           <a href="#" aria-label="S8UL home" className="flex items-center gap-2.5">
             <img
-              src="/IMG-01_logo.webp"
+              src={asset('IMG-01_logo.webp')}
               alt="S8UL Crest"
               className="h-9 w-9 object-contain"
             />
@@ -355,7 +355,7 @@ export default function App() {
                     className="flex gap-4 rounded-2xl border border-white/10 bg-white/[0.04] p-4"
                   >
                     <img
-                      src="/S8UL_JERSEY_FRONT_1.webp"
+                      src={asset('S8UL_JERSEY_FRONT_1.webp')}
                       alt={item.name}
                       className="h-24 w-20 shrink-0 rounded-xl bg-[#F4F1E8] object-contain p-1.5"
                     />
@@ -532,8 +532,8 @@ export default function App() {
             <div className="relative order-1 min-w-0 overflow-hidden lg:order-2">
               <video
                 ref={videoRef}
-                src="/e0fe354b34de4ff7b7a212c713ff53d0.HD-1080p-7.2Mbps-98542355.mp4"
-                poster="/IMG-03_hero-still.jpg"
+                src={asset('e0fe354b34de4ff7b7a212c713ff53d0.HD-1080p-7.2Mbps-98542355.mp4')}
+                poster={asset('IMG-03_hero-still.jpg')}
                 autoPlay
                 loop
                 muted={muted}
@@ -577,12 +577,12 @@ export default function App() {
                 }}
               >
                 <img
-                  src="/S8UL_JERSEY_FRONT_1.webp"
+                  src={asset('S8UL_JERSEY_FRONT_1.webp')}
                   alt="2026 Jersey Front"
                   className="h-24 w-1/2 object-contain sm:h-32"
                 />
                 <img
-                  src="/S8UL_JERSEY_BACK.webp"
+                  src={asset('S8UL_JERSEY_BACK.webp')}
                   alt="2026 Jersey Back"
                   className="h-24 w-1/2 border-l border-[#0B0D12]/10 object-contain sm:h-32"
                 />
@@ -628,7 +628,7 @@ export default function App() {
             className="pointer-events-none absolute inset-0 flex items-center justify-center opacity-[0.06] mix-blend-multiply"
           >
             <img
-              src="/IMG-01_logo.webp"
+              src={asset('IMG-01_logo.webp')}
               alt=""
               className="h-[460px] w-[460px] object-contain"
               style={{
@@ -658,7 +658,7 @@ export default function App() {
                 }`}
               >
                 <img
-                  src="/IMG-03_hero-still.jpg"
+                  src={asset('IMG-03_hero-still.jpg')}
                   alt="S8UL Championship Trophy Lift"
                   className="h-44 w-full object-cover object-center lg:h-48"
                   style={{
@@ -675,10 +675,10 @@ export default function App() {
             <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
               {KIT_PILLARS.map((pillar, i) => {
                 const thumbs = [
-                  '/S8UL_JERSEY_FRONT_1.webp',
-                  '/IMG-01_logo.webp',
-                  '/IMG-02_rocket-ref.png',
-                  '/S8UL_JERSEY_BACK.webp',
+                  asset('S8UL_JERSEY_FRONT_1.webp'),
+                  asset('IMG-01_logo.webp'),
+                  asset('IMG-02_rocket-ref.png'),
+                  asset('S8UL_JERSEY_BACK.webp'),
                 ];
                 return (
                   <article
@@ -723,11 +723,11 @@ export default function App() {
       <footer className="border-t border-white/10 bg-[#0B0D12] px-5 py-10 text-[#F4F1E8] lg:px-12">
         <div className="mx-auto flex max-w-[1440px] flex-wrap items-center justify-between gap-6">
           <div className="flex items-center gap-4">
-            <img src="/IMG-01_logo.webp" alt="S8UL Crest" className="h-10 w-10 object-contain" />
+            <img src={asset('IMG-01_logo.webp')} alt="S8UL Crest" className="h-10 w-10 object-contain" />
             <span className="font-display text-4xl">For the family.</span>
           </div>
           <div className="flex items-center gap-3 text-xs tracking-[0.16em] text-slate-400">
-            <img src="/IMG-02_rocket-ref.png" alt="" className="h-5 w-5 object-contain" />
+            <img src={asset('IMG-02_rocket-ref.png')} alt="" className="h-5 w-5 object-contain" />
             <span>S8UL ESPORTS · iQOO SOUL 2026</span>
           </div>
           <a

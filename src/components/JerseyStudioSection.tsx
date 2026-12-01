@@ -1,4 +1,5 @@
 import { lazy, Suspense, useRef, useState } from 'react';
+import { asset } from '../data/s8ulData';
 import { usePrefersReducedMotion, useScrollProgress } from '../hooks/useScrollProgress';
 
 const Jersey3DCanvas = lazy(() =>
@@ -150,7 +151,7 @@ export function JerseyStudioSection({ onAddToCart }: JerseyStudioSectionProps) {
             fallback={
               <div className="flex h-full min-h-[380px] items-center justify-center">
                 <img
-                  src="/S8UL_JERSEY_FRONT_1.webp"
+                  src={asset('S8UL_JERSEY_FRONT_1.webp')}
                   alt="iQOO SouL 2026 Jersey"
                   className="h-72 object-contain opacity-80"
                 />
